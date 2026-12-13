@@ -123,6 +123,10 @@ class MusicPlayingFragment: Fragment() {
             parentViewModel.seekForward()
         }
 
+        binding.songTitleTextview?.isSelected = true
+        binding.albumTitleTextview?.isSelected = true
+        binding.artistNameTextview?.isSelected = true
+
         return binding.root
     }
 

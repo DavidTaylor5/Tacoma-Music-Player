@@ -6,7 +6,6 @@
     android:layout_height="60dp"
     android:elevation="4dp"
     app:cardCornerRadius="10dp"
-    app:strokeWidth="2dp"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_marginTop="2dp">
 
@@ -69,13 +68,15 @@
                 android:layout_width="match_parent"
                 android:maxLines="1"
                 android:layout_height="wrap_content"
-                android:ellipsize="marquee"
                 android:textAlignment="viewStart"
                 android:text="DEFAULT Text"
                 android:textSize="20dp"
                 android:textColor="@color/text_icons"
                 app:layout_constraintEnd_toEndOf="parent"
                 android:includeFontPadding="false"
+                android:singleLine="true"
+                android:ellipsize="marquee"
+                android:marqueeRepeatLimit="marquee_forever"
                 />
 
             <TextView
