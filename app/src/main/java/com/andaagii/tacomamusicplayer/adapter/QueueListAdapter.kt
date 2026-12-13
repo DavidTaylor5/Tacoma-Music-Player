@@ -80,6 +80,7 @@ class QueueListAdapter(
 
             val container = viewHolder.binding.songContainer
             container.strokeColor = if(currentList[position].showPlayIndicator) Color.GREEN else Color.WHITE
+            viewHolder.binding.songTitleTextView.isSelected = currentList[position].showPlayIndicator
 
             viewHolder.binding.songContainer.setOnClickListener {
                 playSongAtPosition(viewHolder.absoluteAdapterPosition)

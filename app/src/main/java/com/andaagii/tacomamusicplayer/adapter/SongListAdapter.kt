@@ -213,10 +213,6 @@ class SongListAdapter(
             Timber.d("onBindViewHolder artworkUri=$artworkUri")
 
             val customImage = if(songMetadata.albumArtist == Const.USER_PLAYLIST) songMetadata.albumTitle.toString() else "album_${dataSet[position].mediaMetadata.albumTitle}"
-            //TODO Determine if songgroup is using custom image
-//            val customImage = UtilImpl.getImageBaseNameFromExternalStorage(
-//                groupTitle =
-//            )
             UtilImpl.drawMediaItemArt(
                 viewHolder.binding.albumArt,
                 artworkUri,
